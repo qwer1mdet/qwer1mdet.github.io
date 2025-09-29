@@ -3,17 +3,57 @@
   <channel>
     <title>Posts on Even - A super concise theme for Hugo</title>
     <link>http://localhost:1313/post/</link>
-    <description>Recent content in Posts on Even - A super concise theme for Hugo</description>
+    <description>Recent content from Even - A super concise theme for Hugo</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 26 Sep 2025 16:57:13 +0800</lastBuildDate>
-    <atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
+    
+    <managingEditor>xxx@example.com (D-Sketon)</managingEditor>
+    <webMaster>xxx@example.com (D-Sketon)</webMaster>
+    
+    <copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright>
+    
+    <lastBuildDate>Mon, 29 Sep 2025 16:50:19 +0800</lastBuildDate>
+    
+    
+    <atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss&#43;xml" />
+    
+
+    
+    
+
     <item>
-      <title>Some Content</title>
-      <link>http://localhost:1313/post/some-content/</link>
-      <pubDate>Fri, 26 Sep 2025 16:57:13 +0800</pubDate>
-      <guid>http://localhost:1313/post/some-content/</guid>
-      <description>Hi Hello World</description>
+      <title>My First Read</title>
+      <link>http://localhost:1313/post/my-first-read/</link>
+      <pubDate>Mon, 29 Sep 2025 16:50:19 &#43;0800</pubDate>
+      <author>xxx@example.com (D-Sketon)</author>
+      <guid>http://localhost:1313/post/my-first-read/</guid>
+      <description>
+        <![CDATA[<h1>My First Read</h1><p>Author: D-Sketon(xxx@example.com)</p>
+        
+          ERP BOM查询语法 Select MS.SEGMENT1 装配件, MS.DESCRIPTION 装配件描述, BBOM.ALTERNATE_BOM_DESIGNATOR 替代BOM, bic.ITEM_NUM 序号, BIC.OPERATION_SEQ_NUM 工序, MSI.SEGMENT1 组件编号, MSI.DESCRIPTION 组件描述, BIC.COMPONENT_QUANTITY 单位用量, BIC.COMPONENT_YIELD_FACTOR 损耗, BIC.CHANGE_NOTICE ECO, BIC.SUPPLY_SUBINVENTORY 供应子库, BIC.WIP_SUPPLY_TYPE 供应类
+        
+        <hr><p>Published on 2025-09-29 at <a href='http://localhost:1313/'>Even - A super concise theme for Hugo</a>, last modified on 2025-09-29</p>]]>
+      </description>
+      
     </item>
+    
+    
+
+    <item>
+      <title>Mo Yc Blog</title>
+      <link>http://localhost:1313/post/some-content/</link>
+      <pubDate>Fri, 26 Sep 2025 16:57:13 &#43;0800</pubDate>
+      <author>xxx@example.com (D-Sketon)</author>
+      <guid>http://localhost:1313/post/some-content/</guid>
+      <description>
+        <![CDATA[<h1>Mo Yc Blog</h1><p>Author: D-Sketon(xxx@example.com)</p>
+        
+          #不可退回税问题处理 背景 发票生成时存在不可退税 select poh.SEGMENT1,plla.LINE_LOCATION_ID,pda.DESTINATION_TYPE_CODE,pda.PO_DISTRIBUTION_ID,pda.RECOVERABLE_TAX,pda.NONRECOVERABLE_TAX,pol.LINE_NUM,pol.* from po_headers_all poh, po_lines_all pol,po_line_locations_all plla,po_distributions_all pda where poh.PO_HEADER_ID = pol.PO_HEADER_ID and pol.PO_LINE_ID = plla.PO_LINE_ID and pol.PO_HEADER_ID = plla.PO_HEADER_ID and plla.LINE_LOCATION_ID = pda.LINE_LOCATION_ID and pol.PO_LINE_ID IN (10233590/,,,/); select t.PO_LINE_ID, t.RECOVERY_RATE, t.RECOVERABLE_TAX 可退回税, t.NONRECOVERABLE_TAX 不可退回税, t.* from
+        
+        <hr><p>Published on 2025-09-26 at <a href='http://localhost:1313/'>Even - A super concise theme for Hugo</a>, last modified on 2025-09-26</p>]]>
+      </description>
+      
+    </item>
+    
   </channel>
 </rss>
